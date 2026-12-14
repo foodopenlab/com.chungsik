@@ -18,7 +18,7 @@ const OPERATED = [
     label: "운영 채널",
     links: [
       { title: "YouTube @foodopenlab", href: "https://www.youtube.com/@foodopenlab" },
-      { title: "YouTube @TodayKoreaFood (미국 대상)", href: "https://www.youtube.com/@TodayKoreaFood" },
+      { title: "YouTube @TodayKoreaFood (라틴아메리카 대상, 멕시코 중심)", href: "https://www.youtube.com/@TodayKoreaFood" },
       { title: "Instagram @foodopenlab", href: "https://www.instagram.com/foodopenlab" },
     ],
   },
